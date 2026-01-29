@@ -45,7 +45,6 @@ document.addEventListener("DOMContentLoaded", () => {
     // ---------- Handle Add Task ----------
     function handleAddTask(event) {
         event.preventDefault();
-        alert();
         const titleInput = todoForm.querySelector("#taskName");
         const dateInput = todoForm.querySelector("#dueDate");
         const title = titleInput.value.trim();
